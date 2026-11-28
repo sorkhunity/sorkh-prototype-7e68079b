@@ -1,2 +1,8 @@
-# sorkh-prototype-7e68079b
-سلام — built with Sorkh.app
+# سلام
+
+Built with Sorkh.app Make.
+
+```
+npm install
+npm run dev
+```
